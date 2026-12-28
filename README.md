@@ -23,6 +23,18 @@ A free, open-source Android app for steps, food, weight and workouts. Point the 
 
 It needs Android 8 or newer and is about 56 MB. There is no iPhone version. The [install guide](docs/INSTALL.md) explains every message you may see. Older versions and what changed are on the [releases page](https://github.com/JaideepKalekudithi/open-gym-app/releases/latest).
 
+## Scan your food
+
+Take a photo of your meal, and AI lists each food with its estimated weight, calories, protein, carbs, sugars and fat. Correct anything that looks wrong, then save it to your diary.
+
+<p>
+  <img src="docs/images/scan.png" width="220" alt="Scan food: a photo of dal, rice, roti and a potato and pea curry, with the Find the food button">
+  <img src="docs/images/scan-result.png" width="220" alt="Check your scan: 150 g of dal with 190 kcal, protein, carbs, sugars and fat">
+  <img src="docs/images/scan-total.png" width="220" alt="The whole meal: about 753 kcal, with the choice of meal and the Save meal button">
+</p>
+
+*These are real app screens, but the plate is a computer-made picture and the numbers are an example, not a real AI result. Scanning needs your own AI key.*
+
 ## What it does
 
 | Works without a key | Needs your own AI key |
