@@ -1,0 +1,9 @@
+// The compiler writes folder names into the app. This hides the user name of whoever builds it.
+// The setting cannot hold a space, so it stops at the first one.
+def userFolder = System.getProperty('user.home').replace('\\', '/').split(' ')[0]
+
+allprojects {
+  plugins.withId('com.android.application') {
+    android.defaultConfig.externalNativeBuild.cmake.cppFlags "-ffile-prefix-map=$userFolder=user"
+  }
+}

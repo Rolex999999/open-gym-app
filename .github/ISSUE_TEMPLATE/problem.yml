@@ -1,0 +1,42 @@
+name: Something doesn't work
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **Never paste your AI key here.** Everyone can read this page. Please also check screenshots for personal details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen too?
+      placeholder: |
+        1. Open …
+        2. Tap …
+  - type: input
+    id: version
+    attributes:
+      label: GymApp version
+      description: At the bottom of the More page
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Galaxy S24, Android 16
+    validations:
+      required: true
+  - type: checkboxes
+    id: key
+    attributes:
+      label: Before you send this
+      options:
+        - label: There is no AI key or personal detail in my text or pictures.
+          required: true

@@ -1,0 +1,14 @@
+name: Idea or better translation
+description: Suggest a change, a food or better words
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **Never paste your AI key here.** Everyone can read this page.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: For a translation, give the language, the text now and a better one.
+    validations:
+      required: true
