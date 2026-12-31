@@ -6,7 +6,7 @@ You need an Android phone with **Android 8 or newer**. To check, open **Settings
 
 ## Install
 
-1. On your phone, tap **[Download GymApp](https://github.com/JaideepKalekudithi/open-gym-app/releases/latest/download/GymApp.apk)**.
+1. On your phone, tap **[Download GymApp](https://github.com/Rolex999999/open-gym-app/releases/latest/download/GymApp.apk)**.
 2. If your browser warns about this kind of file, tap **Download anyway**.
 3. Open the file from the download message, or from **Files → Downloads**.
 4. Android may say that your phone can't install unknown apps from this source. Tap **Settings**, turn on **Allow from this source**, and go back.
@@ -55,7 +55,7 @@ Hold the GymApp icon and tap **Uninstall**. This deletes your diary and everythi
 
 ## Check the file (optional)
 
-Each version on the [releases page](https://github.com/JaideepKalekudithi/open-gym-app/releases/latest) comes with a `.sha256` file. It holds a long number that changes if even one bit of the app does. On Windows:
+Each version on the [releases page](https://github.com/Rolex999999/open-gym-app/releases/latest) comes with a `.sha256` file. It holds a long number that changes if even one bit of the app does. On Windows:
 
 ```powershell
 Get-FileHash .\GymApp.apk -Algorithm SHA256

@@ -15,7 +15,7 @@ test('shows the version and opens the page with new versions, only when asked', 
   expect(openURL).not.toHaveBeenCalled();
   await press('Check for updates');
   expect(openURL.mock.calls).toEqual([
-    ['https://github.com/JaideepKalekudithi/open-gym-app/releases/latest'],
+    ['https://github.com/Rolex999999/open-gym-app/releases/latest'],
   ]);
   openURL.mockRestore();
 });

@@ -187,7 +187,7 @@ test('names the app, and sends only the barcode', async () => {
   expect(url).toBe(
     'https://world.openfoodfacts.org/api/v3.6/product/3017620422003.json?fields=code,product_name,brands,serving_size,serving_quantity,serving_quantity_unit,nutrition',
   );
-  expect(options.headers).toEqual({ 'User-Agent': expect.stringMatching(/^GymApp\/\d+\.\d+\.\d+ \(Android; \+https:\/\/github\.com\/JaideepKalekudithi\/open-gym-app\)$/) });
+  expect(options.headers).toEqual({ 'User-Agent': expect.stringMatching(/^GymApp\/\d+\.\d+\.\d+ \(Android; \+https:\/\/github\.com\/Rolex999999\/open-gym-app\)$/) });
   expect(options.body).toBeUndefined();
 });
 

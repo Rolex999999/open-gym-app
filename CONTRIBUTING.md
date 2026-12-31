@@ -12,7 +12,7 @@ Each language is one file in [`src/i18n/translations`](src/i18n/translations), w
 
 ## Problems and ideas
 
-Open an [issue](https://github.com/JaideepKalekudithi/open-gym-app/issues). Never post your AI key, and check screenshots for personal details. Please ask before starting on something big.
+Open an [issue](https://github.com/Rolex999999/open-gym-app/issues). Never post your AI key, and check screenshots for personal details. Please ask before starting on something big.
 
 ## Code
 

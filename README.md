@@ -15,13 +15,13 @@ A free, open-source Android app for steps, food, weight and workouts. Point the 
 
 ## Download
 
-### [⬇ Download GymApp (APK)](https://github.com/JaideepKalekudithi/open-gym-app/releases/latest/download/GymApp.apk)
+### [⬇ Download GymApp (APK)](https://github.com/Rolex999999/open-gym-app/releases/latest/download/GymApp.apk)
 
 1. On your Android phone, tap the link above. The app file downloads right away.
 2. Open the file. If Android asks, allow your browser to install apps.
 3. Open GymApp and answer a few questions.
 
-It needs Android 8 or newer and is about 56 MB. There is no iPhone version. The [install guide](docs/INSTALL.md) explains every message you may see. Older versions and what changed are on the [releases page](https://github.com/JaideepKalekudithi/open-gym-app/releases/latest).
+It needs Android 8 or newer and is about 56 MB. There is no iPhone version. The [install guide](docs/INSTALL.md) explains every message you may see. Older versions and what changed are on the [releases page](https://github.com/Rolex999999/open-gym-app/releases/latest).
 
 ## Scan your food
 
@@ -65,7 +65,7 @@ Food photos and chat go only to the AI company you choose. Barcodes and packaged
 
 ## Questions, problems and ideas
 
-Open an [issue](https://github.com/JaideepKalekudithi/open-gym-app/issues). **Never post your AI key**, and check screenshots for personal details. For security problems, follow [SECURITY.md](SECURITY.md).
+Open an [issue](https://github.com/Rolex999999/open-gym-app/issues). **Never post your AI key**, and check screenshots for personal details. For security problems, follow [SECURITY.md](SECURITY.md).
 
 Want to help with a language, a food or the code? See [CONTRIBUTING.md](CONTRIBUTING.md). How the app is made is in [docs/DESIGN.md](docs/DESIGN.md).
 
