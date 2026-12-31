@@ -4,6 +4,8 @@ Food photos and chat are the only parts that need a key. A key is like a passwor
 
 **A subscription is not a key.** ChatGPT Plus, Claude Pro and Gemini subscriptions work in those companies' own apps. A key is separate, and usually has its own bill.
 
+[▶ Watch how to do it](video/PhotoGym-intro.mp4) (the key part starts at 0:20).
+
 ## Which company?
 
 | Company | Get a key | Prices | Limit what you spend |

@@ -15,6 +15,8 @@ A free, open-source Android app for steps, food, weight and workouts. Point the 
 
 *The pictures show made-up data.*
 
+**[▶ Watch the short video](docs/video/PhotoGym-intro.mp4)** (1:22): what the app does, and how to set up your AI key.
+
 ## Download
 
 ### [⬇ Download Photo Gym (APK)](https://github.com/Rolex999999/open-gym-app/releases/latest/download/PhotoGym.apk)
