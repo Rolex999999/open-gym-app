@@ -10,16 +10,16 @@ import { BodyText } from './Screen';
 
 const NOTES: Record<Note, string> = {
   minimumCalories:
-    'This is the lowest calorie target GymApp suggests. For less, talk to a doctor or dietitian.',
+    'This is the lowest calorie target Photo Gym suggests. For less, talk to a doctor or dietitian.',
   goalReached: 'You reached your goal weight, so this target keeps your weight steady.',
   underweight:
     'Your weight is low for your height, so this target keeps your weight steady. A doctor or dietitian can help you choose a goal.',
   underweightEdited:
     'Your weight is low for your height. A doctor or dietitian can help you choose a goal.',
   under18:
-    'GymApp does not set calorie targets for under-18s. A doctor or dietitian can help with food goals.',
+    'Photo Gym does not set calorie targets for under-18s. A doctor or dietitian can help with food goals.',
   professionalAdvice:
-    'GymApp does not set calorie targets for you. Your doctor, midwife or dietitian can help with food goals.',
+    'Photo Gym does not set calorie targets for you. Your doctor, midwife or dietitian can help with food goals.',
 };
 
 export function TargetNotes({ notes }: { notes: Note[] }) {

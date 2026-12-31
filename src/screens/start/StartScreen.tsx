@@ -214,7 +214,7 @@ function Questions({ start, first, onLeave }: Props) {
     case 'welcome':
       return (
         <StartPage
-          title={t('Welcome to GymApp')}
+          title={t('Welcome to Photo Gym')}
           help={t('A few questions set your daily targets. Your details stay on this phone.')}
           next={{ title: t('Start##questions'), disabled: saving, onPress: () => goTo(index + 1) }}>
           <Button
@@ -308,7 +308,7 @@ function Questions({ start, first, onLeave }: Props) {
         <StartPage
           {...page}
           title={t('Are you pregnant or breastfeeding, or have you ever had an eating disorder?')}
-          help={t('We save only yes or no. If yes, GymApp tracks your food without setting calorie targets.')}
+          help={t('We save only yes or no. If yes, Photo Gym tracks your food without setting calorie targets.')}
           next={next(answers.advice !== null)}>
           {cards(ADVICE, answers.advice, (advice) => change({ advice }))}
         </StartPage>

@@ -22,7 +22,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: GymApp version
+      label: Photo Gym version
       description: At the bottom of the More page
     validations:
       required: true

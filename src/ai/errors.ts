@@ -10,7 +10,7 @@ const MESSAGES = {
   notAllowed:
     'The company does not allow this. The key may lack permission, or your country may not be supported.',
   refused: 'The AI did not want to answer this. Try it another way.',
-  offline: 'The AI could not be reached. Check your internet connection. The rest of GymApp works without it.',
+  offline: 'The AI could not be reached. Check your internet connection. The rest of Photo Gym works without it.',
   slow: 'The AI took too long. Try again.',
   failed: 'The AI could not answer. Try again, or choose another model in AI settings.',
   unusable: 'The AI’s answer could not be used. Try again.',

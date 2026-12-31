@@ -105,7 +105,7 @@ describe('Latin words and numbers inside Urdu and Arabic', () => {
   const RLM = '\u200f';
   test('a sentence runs from right to left, also when it starts with a Latin name', () => {
     inLanguage('ur', () => {
-      expect(t('Welcome to GymApp').startsWith(RLM)).toBe(true);
+      expect(t('Welcome to Photo Gym').startsWith(RLM)).toBe(true);
       expect(t('{n} days', { n: 3 }).startsWith(RLM)).toBe(true);
     });
   });

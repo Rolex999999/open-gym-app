@@ -76,7 +76,7 @@ test('saves a backup on the phone', async () => {
   await open();
   await press('Save on this phone');
   await shows('Backup saved.');
-  const text = testPhotos.texts.get(`${CHOSEN_FOLDER}gymapp-backup-2026-12-26.json`) ?? '';
+  const text = testPhotos.texts.get(`${CHOSEN_FOLDER}photo-gym-backup-2026-12-26.json`) ?? '';
   expect(JSON.parse(text).weights).toHaveLength(2);
   expect(text).not.toContain(SECRET);
 });
@@ -113,7 +113,7 @@ test('restoring shows what is in the file first, then replaces everything', asyn
   await press('Choose a backup file');
   await shows(/^Backup from Sunday, (December 20|20 December)$/);
   expect(screen.getByLabelText('Days with food 2')).toBeOnTheScreen();
-  await shows('This replaces everything in GymApp on this phone.');
+  await shows('This replaces everything in Photo Gym on this phone.');
   expect(await rows('diary_entries')).toBe(0);
   await press('Replace my data');
   // Today, without restarting the app.
@@ -176,8 +176,8 @@ test('a backup without a profile leads to setup', async () => {
 });
 
 test.each([
-  ['something else', 'PNG', 'This is not a GymApp backup, or it is damaged. Nothing was changed.'],
-  ['a newer backup', '{"app":"gymapp","format":9}', 'This backup was made by a newer GymApp. Update the app first.'],
+  ['something else', 'PNG', 'This is not a Photo Gym backup, or it is damaged. Nothing was changed.'],
+  ['a newer backup', '{"app":"gymapp","format":9}', 'This backup was made by a newer Photo Gym. Update the app first.'],
 ])('refuses %s', async (_, text, message) => {
   await fileToPick(() => text);
   testStorage.open = () => db;
@@ -194,7 +194,7 @@ test('refuses a file that is too large, or cannot be opened', async () => {
   await shows('This file could not be opened. Try again.');
   testPhotos.size = 1e9;
   await press('Choose a backup file');
-  await shows('This file is too large to be a GymApp backup.');
+  await shows('This file is too large to be a Photo Gym backup.');
 });
 
 test('a restore that fails keeps the old data and can be tried again', async () => {

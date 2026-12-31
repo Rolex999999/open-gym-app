@@ -1,4 +1,6 @@
-# GymApp
+# Photo Gym
+
+*Photo Gym was called GymApp until version 1.0.*
 
 A free, open-source Android app for steps, food, weight and workouts. Point the camera at your plate, homemade food too, and AI estimates the calories, carbs, protein, sugars and fats.
 
@@ -15,11 +17,11 @@ A free, open-source Android app for steps, food, weight and workouts. Point the 
 
 ## Download
 
-### [⬇ Download GymApp (APK)](https://github.com/Rolex999999/open-gym-app/releases/latest/download/GymApp.apk)
+### [⬇ Download Photo Gym (APK)](https://github.com/Rolex999999/open-gym-app/releases/latest/download/PhotoGym.apk)
 
 1. On your Android phone, tap the link above. The app file downloads right away.
 2. Open the file. If Android asks, allow your browser to install apps.
-3. Open GymApp and answer a few questions.
+3. Open Photo Gym and answer a few questions.
 
 It needs Android 8 or newer and is about 56 MB. There is no iPhone version. The [install guide](docs/INSTALL.md) explains every message you may see. Older versions and what changed are on the [releases page](https://github.com/Rolex999999/open-gym-app/releases/latest).
 
@@ -78,4 +80,4 @@ The code is under the [MIT license](LICENSE). Other parts have their own terms, 
 - Fonts: Fraunces, Plus Jakarta Sans and JetBrains Mono, under the SIL Open Font License.
 - Barcode reading: Google ML Kit, under [Google's terms](https://developers.google.com/ml-kit/terms). This part is free, but not open source.
 
-GymApp is not connected to or approved by any company named here.
+Photo Gym is not connected to or approved by any company named here.

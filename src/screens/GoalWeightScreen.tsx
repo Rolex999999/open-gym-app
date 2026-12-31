@@ -26,7 +26,7 @@ export function GoalWeightScreen() {
         <GoalForm heightCm={profile.heightCm} />
       ) : (
         <BodyText>
-          {t('GymApp does not set a goal weight for you. Your doctor or dietitian can help.')}
+          {t('Photo Gym does not set a goal weight for you. Your doctor or dietitian can help.')}
         </BodyText>
       )}
     </Screen>
@@ -51,7 +51,7 @@ function GoalForm({ heightCm }: { heightCm: number }) {
       ? t(WEIGHT_ERROR[units])
       : kg < lowest
         ? t(
-            'For your height, the lowest goal GymApp accepts is {weight}. For less, talk to a doctor or dietitian.',
+            'For your height, the lowest goal Photo Gym accepts is {weight}. For less, talk to a doctor or dietitian.',
             { weight: nameLowest(lowest, units) },
           )
         : undefined;

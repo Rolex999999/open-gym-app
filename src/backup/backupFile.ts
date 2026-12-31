@@ -8,7 +8,7 @@ const SHARED_FOLDER = 'backups';
 /** Many years of food take about 10 MB. */
 const LARGEST_FILE = 50 * 1024 * 1024;
 
-export const nameBackup = (now: Date) => `gymapp-backup-${toDateString(now)}.json`;
+export const nameBackup = (now: Date) => `photo-gym-backup-${toDateString(now)}.json`;
 
 const sharedFolder = () => new Directory(Paths.cache, SHARED_FOLDER);
 

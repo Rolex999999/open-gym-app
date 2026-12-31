@@ -12,7 +12,7 @@ import { newSet } from '@/workouts/workout';
 import { milk, rice } from './foods';
 import { man } from './profiles';
 
-/** Fills a database with a bit of everything GymApp stores. All of it is made up. */
+/** Fills a database with a bit of everything Photo Gym stores. All of it is made up. */
 export async function fillWithEverything(db: Db): Promise<void> {
   await setSettings(db, {
     profile: man,

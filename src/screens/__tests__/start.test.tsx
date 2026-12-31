@@ -44,7 +44,7 @@ const begin = async () => {
   await open();
   await shows('Choose your language');
   await next();
-  await shows('Welcome to GymApp');
+  await shows('Welcome to Photo Gym');
   await press('Start');
   await shows('Which formula fits your body?');
 };
@@ -156,7 +156,7 @@ test('the welcome page has no way around the questions, and Other explains nothi
   expect(screen.queryByText(/middle of the two/)).toBeNull();
   expect(screen.getByRole('radio', { name: 'Other' })).toBeOnTheScreen();
   await press('Back');
-  await shows('Welcome to GymApp');
+  await shows('Welcome to Photo Gym');
   expect(screen.queryByText(/skip/i)).toBeNull();
 });
 
@@ -190,8 +190,8 @@ test('wheels: feet and inches, and a day that fits the month', async () => {
 test.each([
   ['29', '2', '2001', 'This is not a real date.'],
   ['30', '2', '2000', 'This is not a real date.'],
-  ['1', '1', '2027', 'GymApp is for people from 13 to 100 years old.'],
-  ['27', '12', '2013', 'GymApp is for people from 13 to 100 years old.'],
+  ['1', '1', '2027', 'Photo Gym is for people from 13 to 100 years old.'],
+  ['27', '12', '2013', 'Photo Gym is for people from 13 to 100 years old.'],
 ])('a birth date of %s/%s/%s is refused', async (day, month, year, message) => {
   await begin();
   await answerUntil('birth');
@@ -294,7 +294,7 @@ test('looking at the languages and keeping the same one goes on', async () => {
   await press('Language');
   await shows('Choose your language');
   await next();
-  await shows('Welcome to GymApp');
+  await shows('Welcome to Photo Gym');
   await press('Language');
   await press('Deutsch, German', 'radio');
   await next();

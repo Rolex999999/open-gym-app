@@ -7,9 +7,9 @@ Set-Location (Split-Path $PSScriptRoot)
 
 if (-not (Test-Path $Key)) { throw "There is no key at $Key." }
 $version = (Get-Content app.json -Raw -Encoding UTF8 | ConvertFrom-Json).expo.version
-$unsigned = "dist\GymApp-$version-unsigned.apk"
+$unsigned = "dist\PhotoGym-$version-unsigned.apk"
 # The same name every time, so that the README's download button always gets the newest one.
-$signed = 'dist\GymApp.apk'
+$signed = 'dist\PhotoGym.apk'
 if (-not (Test-Path $unsigned)) { throw "Run scripts\build-release.ps1 first. $unsigned is missing." }
 
 $tools = Get-ChildItem "$env:ANDROID_HOME\build-tools" -Directory |

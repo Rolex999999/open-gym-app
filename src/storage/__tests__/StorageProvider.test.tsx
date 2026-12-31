@@ -41,7 +41,7 @@ test('newer database shows the update message', async () => {
 
   expect(
     await screen.findByText(
-      'This data was made by a newer version of GymApp. Please update the app. Your data has not been changed.',
+      'This data was made by a newer version of Photo Gym. Please update the app. Your data has not been changed.',
     ),
   ).toBeOnTheScreen();
   expect(screen.queryByRole('button', { name: 'Try again' })).toBeNull();
@@ -58,7 +58,7 @@ test('failed open can be retried', async () => {
 
   expect(
     await screen.findByText(
-      'GymApp could not open its storage. Check that your phone has free space, then try again.',
+      'Photo Gym could not open its storage. Check that your phone has free space, then try again.',
     ),
   ).toBeOnTheScreen();
   expect(consoleWarn).toHaveBeenCalledWith('Storage error:', 'disk full');

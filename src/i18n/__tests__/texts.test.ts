@@ -37,7 +37,7 @@ test('texts from data are known', () => {
 });
 
 /** Names, units and words that are the same in many languages. */
-const MAY_STAY = /^(\{\w+\}|[\s(),:.%+-]|Open Food Facts|OpenRouter|GymApp|AI|API|BMI|Health Connect|Play Store|Google Drive|kcal|kg|lb|ml|g)*$/;
+const MAY_STAY = /^(\{\w+\}|[\s(),:.%+-]|Open Food Facts|OpenRouter|Photo Gym|AI|API|BMI|Health Connect|Play Store|Google Drive|kcal|kg|lb|ml|g)*$/;
 
 test('every language but English has a file', () => {
   expect(['en', ...languagesReady].sort()).toEqual(LANGUAGES.map(({ code }) => code).sort());

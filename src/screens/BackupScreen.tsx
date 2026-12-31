@@ -27,9 +27,9 @@ type Message = { part: Part; text: string; failed: boolean };
 type Found = { backup: Backup; leftOut: number };
 
 const PROBLEMS = {
-  notABackup: 'This is not a GymApp backup, or it is damaged. Nothing was changed.',
-  newer: 'This backup was made by a newer GymApp. Update the app first.',
-  tooLarge: 'This file is too large to be a GymApp backup.',
+  notABackup: 'This is not a Photo Gym backup, or it is damaged. Nothing was changed.',
+  newer: 'This backup was made by a newer Photo Gym. Update the app first.',
+  tooLarge: 'This file is too large to be a Photo Gym backup.',
 };
 
 /** Also opens before setup, for people with a new phone. */
@@ -141,7 +141,7 @@ export function BackupScreen() {
         disabled={working}
         onPress={() => void back('save')}
       />
-      <HelpText>{t('Android may ask you to choose or make a folder first, such as “GymApp”.')}</HelpText>
+      <HelpText>{t('Android may ask you to choose or make a folder first, such as “Photo Gym”.')}</HelpText>
       {messageFor('backup')}
 
       <Heading>{t('Restore')}</Heading>
@@ -173,7 +173,7 @@ export function BackupScreen() {
       </BodyText>
       <DeleteButton
         title={t('Delete all my data')}
-        question={t('Delete everything in GymApp?')}
+        question={t('Delete everything in Photo Gym?')}
         confirmTitle={t('Yes, delete everything')}
         keepTitle={t('Keep my data')}
         disabled={working}
@@ -211,7 +211,7 @@ function FoundBackup({ found, working, onRestore, onCancel }: FoundProps) {
       {found.leftOut > 0 && (
         <ErrorText>{t('{n} damaged items in this file will be left out.', { n: found.leftOut })}</ErrorText>
       )}
-      <BodyText>{t('This replaces everything in GymApp on this phone.')}</BodyText>
+      <BodyText>{t('This replaces everything in Photo Gym on this phone.')}</BodyText>
       <Button title={t('Replace my data')} primary disabled={working} onPress={onRestore} />
       <Button title={t('Cancel')} disabled={working} onPress={onCancel} />
     </Card>

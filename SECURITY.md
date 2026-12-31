@@ -10,7 +10,7 @@ Only the newest version gets fixes.
 
 ## If your AI key may have leaked
 
-Delete it on the AI company's website right away and make a new one. Removing it from GymApp does not switch it off.
+Delete it on the AI company's website right away and make a new one. Removing it from Photo Gym does not switch it off.
 
 ## Official files
 

@@ -74,7 +74,7 @@ export function OwnFoodScreen({ id, correct = false, ...start }: Props) {
         <>
           {wrong && (
             <BodyText>
-              {t('GymApp saves this as your own food and uses it when you scan the product again.')}
+              {t('Photo Gym saves this as your own food and uses it when you scan the product again.')}
             </BodyText>
           )}
           <OwnFoodForm food={wrong} {...start} />

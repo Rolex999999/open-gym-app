@@ -1,4 +1,4 @@
-# How GymApp is made
+# How Photo Gym is made
 
 An Expo and React Native app in TypeScript, for Android 8 and newer. There is no server.
 

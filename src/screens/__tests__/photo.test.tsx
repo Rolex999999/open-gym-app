@@ -154,7 +154,7 @@ test('after an error, the photo and note are still there', async () => {
   await photo();
   await type(NOTE, 'no sugar');
   await find();
-  await shows('The AI could not be reached. Check your internet connection. The rest of GymApp works without it.');
+  await shows('The AI could not be reached. Check your internet connection. The rest of Photo Gym works without it.');
   await photo();
   await find();
   await waitFor(() => expect(screen).toHavePathname('/scan-review'));

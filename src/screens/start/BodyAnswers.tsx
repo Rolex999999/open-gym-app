@@ -247,7 +247,7 @@ type BirthProps = {
 export function BirthAnswer({ value, today, onChange }: BirthProps) {
   const { typing, setTyping, canSwitch } = useTyping();
   const thisYear = Number(today.slice(0, 4));
-  // Too young for GymApp, so everyone has to turn the year and nobody's date is there by chance.
+  // Too young for Photo Gym, so everyone has to turn the year and nobody's date is there by chance.
   const start = value ?? `${thisYear - 12}-01-01`;
   const [year, month, day] = start.split('-').map(Number);
   /** What is typed, also when it is not a date. */
@@ -309,7 +309,7 @@ export function BirthAnswer({ value, today, onChange }: BirthProps) {
         <ErrorText>
           {value === null
             ? t('This is not a real date.')
-            : t('GymApp is for people from 13 to 100 years old.')}
+            : t('Photo Gym is for people from 13 to 100 years old.')}
         </ErrorText>
       )}
       {canSwitch && <TypeSwitch typing={typing} onPress={() => setTyping(!typing)} />}

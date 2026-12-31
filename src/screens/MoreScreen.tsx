@@ -41,7 +41,7 @@ export function MoreScreen() {
         title={t('Check for updates')}
         onPress={() => void Linking.openURL(RELEASES_URL).catch(() => {})}
       />
-      <HelpText>{t('New versions are on GitHub. GymApp never looks for them by itself.')}</HelpText>
+      <HelpText>{t('New versions are on GitHub. Photo Gym never looks for them by itself.')}</HelpText>
       <BodyText>{t('Version {version}', { version: APP_VERSION })}</BodyText>
       <BodyText>{t('Storage: {state}', { state: t(storage) })}</BodyText>
     </Screen>

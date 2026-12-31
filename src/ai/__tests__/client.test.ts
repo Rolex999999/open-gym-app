@@ -123,7 +123,7 @@ test('no internet never repeats the key', async () => {
   expect(error.reason).toBe('offline');
   expect(`${error.message} ${error.stack} ${error.cause} ${JSON.stringify(error)}`).not.toContain(KEY);
   expect(describeAiError(error)).toBe(
-    'The AI could not be reached. Check your internet connection. The rest of GymApp works without it.',
+    'The AI could not be reached. Check your internet connection. The rest of Photo Gym works without it.',
   );
 });
 

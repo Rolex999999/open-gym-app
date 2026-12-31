@@ -1,4 +1,4 @@
-# Helping with GymApp
+# Helping with Photo Gym
 
 Thank you! You do not need to be a programmer.
 

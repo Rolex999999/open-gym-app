@@ -10,7 +10,7 @@ export type Note =
   | 'underweightEdited'
   | 'under18'
   | 'professionalAdvice';
-/** `nutrition` is null when GymApp only tracks food and must not suggest amounts. */
+/** `nutrition` is null when Photo Gym only tracks food and must not suggest amounts. */
 export type Targets = { nutrition: Nutrition | null; steps: number; notes: Note[] };
 
 /** For people who only track. */

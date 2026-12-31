@@ -52,7 +52,7 @@ test('tracking only shows steps and advice, but no calorie number or field', asy
   await renderRouter('src/app');
   await see(
     'Your target: 8,000 steps',
-    'GymApp does not set calorie targets for you. Your doctor, midwife or dietitian can help with food goals.',
+    'Photo Gym does not set calorie targets for you. Your doctor, midwife or dietitian can help with food goals.',
   );
   // Only what was eaten, with no target to compare it to.
   await see('0 kcal');
@@ -67,11 +67,11 @@ test('tracking only shows steps and advice, but no calorie number or field', asy
 test.each([
   [
     { ...man, age: 17, ageRecordedOn: '2999-01-01' },
-    'GymApp does not set calorie targets for under-18s. A doctor or dietitian can help with food goals.',
+    'Photo Gym does not set calorie targets for under-18s. A doctor or dietitian can help with food goals.',
   ],
   [
     small,
-    'This is the lowest calorie target GymApp suggests. For less, talk to a doctor or dietitian.',
+    'This is the lowest calorie target Photo Gym suggests. For less, talk to a doctor or dietitian.',
   ],
   [
     { ...man, weightKg: 55, goal: 'lose' },

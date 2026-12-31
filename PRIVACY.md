@@ -1,10 +1,10 @@
 # Privacy
 
-GymApp has no account, no server, no ads and no tracking. The people who make it receive nothing from your phone.
+Photo Gym has no account, no server, no ads and no tracking. The people who make it receive nothing from your phone.
 
 ## What stays on your phone
 
-Your profile, diary, foods, steps, weights, workouts and chat are stored on your phone. Android's own backup is turned off for GymApp. The app's storage is protected by Android, but not encrypted a second time.
+Your profile, diary, foods, steps, weights, workouts and chat are stored on your phone. Android's own backup is turned off for Photo Gym. The app's storage is protected by Android, but not encrypted a second time.
 
 ## What leaves your phone, and when
 
@@ -20,16 +20,16 @@ Your profile, diary, foods, steps, weights, workouts and chat are stored on your
 
 Every company that receives a request also sees your internet address, and may keep what you send under its own rules. On Gemini's free tier, Google may use it to improve its products.
 
-Location data is removed from a photo before it is sent. GymApp deletes its copy after you save or leave.
+Location data is removed from a photo before it is sent. Photo Gym deletes its copy after you save or leave.
 
-GymApp does not send your birth date, age, height, weight, sex, food names, workouts or past days to the AI by itself. What you type in chat, or show in a photo, is sent.
+Photo Gym does not send your birth date, age, height, weight, sex, food names, workouts or past days to the AI by itself. What you type in chat, or show in a photo, is sent.
 
 ## Permissions
 
 | Permission | Why |
 |---|---|
 | Camera | Food photos and barcodes |
-| Steps (Health Connect) | To show your steps. GymApp only reads them. |
+| Steps (Health Connect) | To show your steps. Photo Gym only reads them. |
 | Notifications, exact alarms and vibration | To tell you that your rest between sets is over |
 | Internet | For the table above |
 | Storage, only on Android 8 and 9 | Those versions need it for taking a photo |
@@ -42,4 +42,4 @@ A backup has everything except your AI key. **It is not encrypted**, so anyone w
 
 ## Deleting
 
-**More → Backup and data → Delete all my data** removes everything GymApp keeps on your phone, including the key. It cannot reach backups you saved, steps in Health Connect, or what an AI company already received.
+**More → Backup and data → Delete all my data** removes everything Photo Gym keeps on your phone, including the key. It cannot reach backups you saved, steps in Health Connect, or what an AI company already received.

@@ -47,7 +47,7 @@ test('explains what a key is, and shows nothing more until a company is chosen',
     'Photo scanning and chat use your own API key. ChatGPT Plus, Claude Pro and similar subscriptions do not include one.',
   );
   await shows(
-    'Make a separate key for GymApp with a spending limit, if the company offers one. Each scan and each question can cost a little.',
+    'Make a separate key for Photo Gym with a spending limit, if the company offers one. Each scan and each question can cost a little.',
   );
   expect(screen.queryByLabelText('API key')).toBeNull();
 });

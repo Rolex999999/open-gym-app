@@ -290,7 +290,7 @@ export function ProfileFormScreen() {
       />
       <ChoiceGroup
         label={t('Are you pregnant or breastfeeding, or have you ever had an eating disorder?')}
-        help={t('We save only yes or no. If yes, GymApp tracks your food without setting calorie targets.')}
+        help={t('We save only yes or no. If yes, Photo Gym tracks your food without setting calorie targets.')}
         options={YES_NO}
         selected={advice ? [advice] : []}
         onPress={setAdvice}

@@ -142,7 +142,7 @@ test('a goal under a healthy weight is refused', async () => {
   await type('Goal weight (kg)', '59.9');
   await press('Save');
   await shows(
-    'For your height, the lowest goal GymApp accepts is 60 kg. For less, talk to a doctor or dietitian.',
+    'For your height, the lowest goal Photo Gym accepts is 60 kg. For less, talk to a doctor or dietitian.',
   );
 });
 
@@ -269,7 +269,7 @@ test.each([
 test('the goal page is closed to them too', async () => {
   await start({ profile: { ...man, needsProfessionalAdvice: true } });
   await open('/goal-weight');
-  await shows('GymApp does not set a goal weight for you. Your doctor or dietitian can help.');
+  await shows('Photo Gym does not set a goal weight for you. Your doctor or dietitian can help.');
   expect(screen.queryByLabelText('Goal weight (kg)')).toBeNull();
 });
 

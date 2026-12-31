@@ -54,7 +54,7 @@ describe('Today', () => {
     testHealth.steps = { [TODAY]: 5200 };
     await open('/');
     await shows(
-      'GymApp can show your steps from Health Connect, Android’s health store. They stay on this phone.',
+      'Photo Gym can show your steps from Health Connect, Android’s health store. They stay on this phone.',
     );
     await shows('Your target: 8,000 steps');
     expect(testHealth.asked).toEqual([]);

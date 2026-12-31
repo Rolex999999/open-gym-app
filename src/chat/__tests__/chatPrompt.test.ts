@@ -13,7 +13,7 @@ const ask = (change: Partial<Parameters<typeof chatPrompt>[0]> = {}) =>
 
 test('without details or earlier chat there is only the question', () => {
   const text = ask();
-  expect(text).toMatch(/^You are the chat helper in GymApp/);
+  expect(text).toMatch(/^You are the chat helper in Photo Gym/);
   expect(text).toMatch(/\n\n<question>\nDinner\?\n<\/question>$/);
   expect(text).not.toMatch(/\n<details>|\n<chat>/);
 });

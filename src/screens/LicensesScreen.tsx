@@ -36,7 +36,7 @@ export function LicensesScreen() {
   return (
     <Screen title={t('Licenses')} onBack={goBack}>
       <BodyText>
-        {t('GymApp uses free parts made by other people. Tap one to read its license.')}
+        {t('Photo Gym uses free parts made by other people. Tap one to read its license.')}
       </BodyText>
       {GROUPS.map(({ id, license, names }) => (
         <ListItem

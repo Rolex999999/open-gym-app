@@ -1,4 +1,4 @@
-"""Draws GymApp's icons: a tilted dumbbell. Run: python scripts/draw-icon.py"""
+"""Draws Photo Gym's icons: a tilted dumbbell. Run: python scripts/draw-icon.py"""
 from PIL import Image, ImageDraw
 
 CORAL = (196, 54, 10, 255)

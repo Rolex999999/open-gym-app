@@ -18,8 +18,8 @@ export function StorageError({ error, onRetry }: { error: Error; onRetry: () => 
       <HideSplash />
       <Text style={[styles.message, { color: colors.ink }]}>
         {isNewer
-          ? t('This data was made by a newer version of GymApp. Please update the app. Your data has not been changed.')
-          : t('GymApp could not open its storage. Check that your phone has free space, then try again.')}
+          ? t('This data was made by a newer version of Photo Gym. Please update the app. Your data has not been changed.')
+          : t('Photo Gym could not open its storage. Check that your phone has free space, then try again.')}
       </Text>
       {!isNewer && (
         <View style={styles.retry}>

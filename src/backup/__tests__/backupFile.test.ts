@@ -3,7 +3,7 @@ import { CHOSEN_FOLDER, testPhotos } from '@/test-support/photoMocks';
 import { deleteSharedBackups, nameBackup, pickBackup, saveBackup, sendBackup } from '../backupFile';
 
 const NOW = new Date(2026, 11, 7, 23, 50);
-const NAME = 'gymapp-backup-2026-12-07.json';
+const NAME = 'photo-gym-backup-2026-12-07.json';
 
 test('the name has the day it is on this phone', () => {
   expect(nameBackup(NOW)).toBe(NAME);
@@ -26,7 +26,7 @@ test('the copy stays for the other app, until the next backup or start', async (
   expect(testPhotos.files.size).toBe(2);
   await sendBackup('two', new Date(2026, 11, 8));
   expect([...testPhotos.files].filter((uri) => uri.includes('backups'))).toEqual([
-    'file:///cache/backups/gymapp-backup-2026-12-08.json',
+    'file:///cache/backups/photo-gym-backup-2026-12-08.json',
   ]);
   deleteSharedBackups();
   expect([...testPhotos.files]).toEqual(['file:///cache/ImagePicker/1.jpg']);

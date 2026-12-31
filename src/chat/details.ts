@@ -52,7 +52,7 @@ function aboutPerson(profile: Profile, { nutrition, steps, notes }: Targets): st
   lines.push(`- Daily targets: ${[...targets, `${count(steps)} steps`].join(', ')}`);
   if (!nutrition) {
     lines.push(
-      '- GymApp sets no calorie target for this person. Do not suggest calorie amounts, eating less or losing weight. Suggest a doctor or dietitian for food goals.',
+      '- Photo Gym sets no calorie target for this person. Do not suggest calorie amounts, eating less or losing weight. Suggest a doctor or dietitian for food goals.',
     );
   }
   return lines;

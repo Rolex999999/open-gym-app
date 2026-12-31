@@ -37,7 +37,7 @@ export function AiSettingsScreen() {
         {t('Photo scanning and chat use your own API key. ChatGPT Plus, Claude Pro and similar subscriptions do not include one.')}
       </BodyText>
       <BodyText>
-        {t('Make a separate key for GymApp with a spending limit, if the company offers one. Each scan and each question can cost a little.')}
+        {t('Make a separate key for Photo Gym with a spending limit, if the company offers one. Each scan and each question can cost a little.')}
       </BodyText>
       {!ai.loading && (
         <>

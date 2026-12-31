@@ -7,7 +7,7 @@ import appJson from '../../app.json';
 const { expo } = appJson;
 
 test('uses the agreed name and Android ID', () => {
-  expect(expo.name).toBe('GymApp');
+  expect(expo.name).toBe('Photo Gym');
   expect(expo.android.package).toBe('io.github.jaideepkalekudithi.gymapp');
 });
 
@@ -128,7 +128,7 @@ class MainActivity : ReactActivity() {
   });
 });
 
-test('other apps cannot send files into GymApp', () => {
+test('other apps cannot send files into Photo Gym', () => {
   expect(JSON.stringify(expo.plugins)).not.toContain('expo-sharing');
 });
 

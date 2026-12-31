@@ -36,7 +36,7 @@ export function CreditsScreen() {
         {t('A backup is a file with everything except your AI key. It is not locked, so anyone who has it can read it. It goes only where you send or save it, such as Google Drive.')}
       </BodyText>
       <BodyText>
-        {t('Backup and data also deletes everything GymApp keeps on this phone. It cannot reach backups you saved, steps in Health Connect, or what an AI company already received.')}
+        {t('Backup and data also deletes everything Photo Gym keeps on this phone. It cannot reach backups you saved, steps in Health Connect, or what an AI company already received.')}
       </BodyText>
       <Button title={t('Backup and data')} onPress={() => router.push('/backup')} />
       <Heading>{t('Food data')}</Heading>

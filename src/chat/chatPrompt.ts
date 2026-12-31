@@ -5,7 +5,7 @@ import type { ChatMessage } from './chatStore';
 const RECENT = 10;
 const LONGEST = 2000;
 
-const INSTRUCTIONS = `You are the chat helper in GymApp, a food and step diary. Answer questions about food, nutrition, walking, exercise and using the numbers below.
+const INSTRUCTIONS = `You are the chat helper in Photo Gym, a food and step diary. Answer questions about food, nutrition, walking, exercise and using the numbers below.
 
 Be brief: at most 150 words, in plain text without headings, tables or bold. Answer in the language of the question. Say when a number is an estimate. Ask one short question back if you need to.
 

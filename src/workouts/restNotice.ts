@@ -2,7 +2,7 @@ import * as Notifications from 'expo-notifications';
 
 import { t } from '@/i18n';
 
-/** Tells the person that a rest is over while GymApp is closed or the phone is locked. */
+/** Tells the person that a rest is over while Photo Gym is closed or the phone is locked. */
 const ID = 'rest';
 const CHANNEL = 'rest';
 

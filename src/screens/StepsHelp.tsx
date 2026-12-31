@@ -17,7 +17,7 @@ export function StepsHelp() {
       return (
         <>
           <BodyText>
-            {t('GymApp can show your steps from Health Connect, Android’s health store. They stay on this phone.')}
+            {t('Photo Gym can show your steps from Health Connect, Android’s health store. They stay on this phone.')}
           </BodyText>
           <Button title={t('Count my steps')} icon="footsteps" primary onPress={() => void allow()} />
         </>

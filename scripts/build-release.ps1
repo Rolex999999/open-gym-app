@@ -41,7 +41,7 @@ try {
 Invoke-Step 'Licenses' { node scripts/build-licenses.mjs --check }
 
 New-Item -ItemType Directory -Force dist | Out-Null
-$file = "dist\GymApp-$($app.version)-unsigned.apk"
+$file = "dist\PhotoGym-$($app.version)-unsigned.apk"
 Copy-Item $built $file -Force
 Write-Host "`n$file is ready to sign (version $($app.version), number $($app.android.versionCode))." -ForegroundColor Green
 Write-Host 'It still has the public test signature. Do not share it.'

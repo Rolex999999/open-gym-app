@@ -42,7 +42,7 @@ test('never has the body, the sex, the age or a food name', () => {
 });
 
 const NO_TARGET =
-  '- GymApp sets no calorie target for this person. Do not suggest calorie amounts, eating less or losing weight. Suggest a doctor or dietitian for food goals.';
+  '- Photo Gym sets no calorie target for this person. Do not suggest calorie amounts, eating less or losing weight. Suggest a doctor or dietitian for food goals.';
 
 test.each([
   ['the health question', { ...picky, needsProfessionalAdvice: true }],

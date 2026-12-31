@@ -1,5 +1,10 @@
 # Changes
 
+## 1.1.0
+
+- GymApp is now called **Photo Gym**. It installs over GymApp, and all data stays.
+- Links lead to the new GitHub address
+
 ## 1.0.0
 
 The first public version.
