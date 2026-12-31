@@ -15,8 +15,6 @@ A free, open-source Android app for steps, food, weight and workouts. Point the 
 
 *The pictures show made-up data.*
 
-**[▶ Watch the short video](docs/video/PhotoGym-intro.mp4)** (1:22): what the app does, and how to set up your AI key.
-
 ## Download
 
 ### [⬇ Download Photo Gym (APK)](https://github.com/Rolex999999/open-gym-app/releases/latest/download/PhotoGym.apk)
@@ -26,6 +24,14 @@ A free, open-source Android app for steps, food, weight and workouts. Point the 
 3. Open Photo Gym and answer a few questions.
 
 It needs Android 8 or newer and is about 56 MB. There is no iPhone version. The [install guide](docs/INSTALL.md) explains every message you may see. Older versions and what changed are on the [releases page](https://github.com/Rolex999999/open-gym-app/releases/latest).
+
+## See how it works
+
+What the app does, and how to set up your AI key:
+
+![Photo Gym in 82 seconds: the Today page, scanning a meal, workouts, and setting up an AI key in 5 steps](docs/video/PhotoGym-intro.gif)
+
+No sound here. [Download the video with music](https://github.com/Rolex999999/open-gym-app/raw/main/docs/video/PhotoGym-intro.mp4), or read the [key guide](docs/AI-KEYS.md).
 
 ## Scan your food
 
